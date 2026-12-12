@@ -14,7 +14,7 @@
     "require": {
         "netresearch/jsonmapper": "^4.0",
         "halaxa/json-machine": "^0.7.0",
-        "nesbot/carbon": "^2.66",
+        "nesbot/carbon": "^3.15",
         "symfony/var-dumper": "^6.2"
     }
 ,
